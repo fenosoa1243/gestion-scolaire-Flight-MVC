@@ -1,5 +1,10 @@
 {
-    "require": {
-        "flightphp/core": "^3.19"
-    }
+    "name": "itu/gestion-scolaire",
+    "authors": [
+        {
+            "name": "fenosoa",
+            "email": "fenosoaraininoro@gmail.com"
+        }
+    ],
+    "require": {}
 }
